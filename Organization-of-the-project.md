@@ -7,7 +7,7 @@ The only one instance of `s_perceptron` is declared in the beginning of `main.c`
 
 'nullptr.h' defines NULLPTR because I was too lazy to look up where it could be found.
 
-`akmatrix.c` and `akmatrix.h` implement an easy way to handle 2-dimensional `**double**` matrices, hiding _some_ of the tediousness of handling matrices in C. It is based on an old university C book example, but it was revised to be compilable with a modern C compiler. (I used gcc 5.4.0 on Linux.) There are quite a few additions to the example. Perhaps, I'll spin this off to a separate project. `akmatrixtest.c` is just something to test some of the akmatrix bundle apart.
+`akmatrix.c` and `akmatrix.h` implement an easy way to handle 2-dimensional **double** matrices, hiding _some_ of the tediousness of handling matrices in C. It is based on an old university C book example, but it was revised to be compilable with a modern C compiler. (I used gcc 5.4.0 on Linux.) There are quite a few additions to the example. Perhaps, I'll spin this off to a separate project. `akmatrixtest.c` is just something to test some of the akmatrix bundle apart.
 
 `configuration.txt` is a file that is read to configure the Perceptron. The coefficients are supposed to come to some implementation that has learned them, or as well, random, as this is still an example of programming. The format of the file is following: 
 
@@ -15,7 +15,7 @@ There are space separated numbers on lines, no keywords, just numbers and spaces
 
 Lines:
 1. Number of layers - used to dimension actual number of layers in the Perceptron
-2. Number of inputs - how many `**double**`s are expected to be read in the input file.
+2. Number of inputs - how many **double**s are expected to be read in the input file.
 
 Then there are sets of 3 lines, for each layer, that describe the layer
 3.1 Number of neurons
